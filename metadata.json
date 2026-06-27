@@ -1,0 +1,6 @@
+{
+  "name": "AgriNature AI",
+  "description": "An AI-powered smart agriculture management system for Indian farmers providing personalized soil analysis, disease detection, crop recommendations, water calculators, weather forecasts, market prices, and farming advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
